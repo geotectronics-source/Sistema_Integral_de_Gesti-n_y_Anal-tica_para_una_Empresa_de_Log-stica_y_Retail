@@ -1,0 +1,41 @@
+producto_id,nombre_producto,categoria,precio,costo,proveedor
+26,Impresora Multifuncional,Computación,,383.1,Distribuidora Global
+28,Router WiFi,Accesorios,,247.16,
+8,Tablet 10 pulgadas,Accesorios,,275.4,Distribuidora Global
+21,Teclado Mecánico,Computación,,501.79,Proveedora Nacional
+28,Tablet 10 pulgadas,Accesorios,371.38,338.63,Distribuidora Global
+26,Mouse Inalámbrico,Electrónica,144.31,81.69,Distribuidora Global
+5,Monitor 24 pulgadas,,909.93,598.94,Distribuidora Global
+23,Impresora Multifuncional,Accesorios,350.91,398.97,TechSupply SA
+19,Teclado Mecánico,Computación,392.23,277.9,Proveedora Nacional
+8,Router WiFi,,,547.83,Importadora Centroamérica
+7,Mouse Inalámbrico,Accesorios,433.48,446.8,Importadora Centroamérica
+2,Teclado Mecánico,,367.45,390.53,Proveedora Nacional
+2,Audífonos Bluetooth,Oficina,,484.47,TechSupply SA
+16,Disco Duro Externo,Accesorios,481.76,285.78,Distribuidora Global
+9,Smartphone 5G,Electrónica,595.64,608.78,
+21,Disco Duro Externo,Accesorios,242.99,302.99,Distribuidora Global
+20,Audífonos Bluetooth,,705.28,651.38,Distribuidora Global
+18,Disco Duro Externo,Accesorios,625.48,584.7,Proveedora Nacional
+23,Smartphone 5G,Computación,,490.19,TechSupply SA
+10,Teclado Mecánico,Computación,401.71,480.92,Importadora Centroamérica
+20,Impresora Multifuncional,,760.54,593.94,Proveedora Nacional
+11,Disco Duro Externo,Accesorios,,401.16,Distribuidora Global
+11,Impresora Multifuncional,,,422.13,
+11,Mouse Inalámbrico,Accesorios,437.3,411.88,Distribuidora Global
+19,Monitor 24 pulgadas,Accesorios,108.3,78.27,TechSupply SA
+29,Monitor 24 pulgadas,Oficina,243.94,150.46,Importadora Centroamérica
+11,Smartphone 5G,,1032.65,679.86,
+19,Teclado Mecánico,Oficina,427.2,407.47,TechSupply SA
+29,Smartphone 5G,Computación,483.18,304.47,
+19,Audífonos Bluetooth,,745.07,691.18,Proveedora Nacional
+1,Mouse Inalámbrico,Computación,,473.58,
+29,Impresora Multifuncional,Accesorios,,341.85,Distribuidora Global
+11,Audífonos Bluetooth,,954.74,549.98,Proveedora Nacional
+27,Monitor 24 pulgadas,Computación,,197.5,TechSupply SA
+24,Smartphone 5G,Oficina,134.46,88.58,
+7,Tablet 10 pulgadas,Computación,223.48,242.87,
+19,Disco Duro Externo,,168.05,185.71,Proveedora Nacional
+27,Impresora Multifuncional,Electrónica,57.48,68.52,Distribuidora Global
+26,Laptop 14 pulgadas,Oficina,777.01,600.25,TechSupply SA
+27,Impresora Multifuncional,Accesorios,399.35,301.6,Importadora Centroamérica

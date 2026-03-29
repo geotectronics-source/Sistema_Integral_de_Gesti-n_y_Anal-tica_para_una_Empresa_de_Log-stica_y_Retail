@@ -1,0 +1,41 @@
+devolucion_id,venta_id,motivo,monto_devuelto,fecha_devolucion
+26,30,Entrega tardía,190.89,2024-12-24
+5,22,Daño en transporte,0.0,2022-07-27
+23,6,,699.5,2022-08-06
+4,26,Entrega tardía,0.0,2024-10-03
+5,30,No era lo esperado,0.0,2025-03-13
+19,34,Entrega tardía,0.0,2024-06-04
+29,28,Entrega tardía,724.76,2022-05-04
+7,7,Entrega tardía,-50.0,2024-12-26
+26,12,Producto defectuoso,0.0,2024-01-19
+20,17,Producto incorrecto,50.99,2025-09-15
+14,2,Producto incorrecto,0.0,2022-07-27
+17,29,Producto incorrecto,187.93,2023-07-15
+28,22,Daño en transporte,418.3,2023-09-30
+9,20,Producto incorrecto,603.04,2024-04-28
+14,8,Daño en transporte,32.21,2022-02-21
+13,11,Entrega tardía,273.62,2023-04-25
+10,34,No era lo esperado,165.42,2022-02-20
+27,13,Daño en transporte,106.51,2022-01-21
+29,32,Producto incorrecto,-50.0,2025-02-01
+9,31,Producto incorrecto,0.0,2025-08-02
+1,26,Producto incorrecto,436.07,2024-11-25
+7,31,Entrega tardía,308.68,2024-11-05
+24,28,,0.0,2022-04-04
+9,28,Entrega tardía,171.07,2023-08-29
+30,23,Producto incorrecto,-50.0,2022-08-21
+27,6,Producto incorrecto,77.86,2022-10-30
+18,32,,39.12,2022-07-01
+5,33,Entrega tardía,76.9,2023-01-12
+28,17,,-50.0,2023-01-26
+9,12,Producto incorrecto,-50.0,2025-02-13
+32,12,Producto defectuoso,-50.0,2025-03-13
+14,14,,-50.0,2023-01-31
+6,7,Daño en transporte,0.0,2026-02-26
+12,9,Producto defectuoso,714.12,2025-12-10
+21,11,,-50.0,2023-07-03
+17,20,Daño en transporte,0.0,2025-08-11
+18,4,,57.15,2023-11-29
+13,4,Daño en transporte,0.0,2023-09-12
+9,4,Daño en transporte,164.28,2023-07-31
+14,4,Producto incorrecto,0.0,2024-11-30

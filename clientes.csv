@@ -1,0 +1,41 @@
+cliente_id,nombre,edad,ciudad,segmento,fecha_registro
+16,Juan Pérez,,Villa Nueva,Corporativo,2023-01-23
+17,Héctor Molina,,Guatemala,Corporativo,2022-01-28
+15,Juan Pérez,,Guatemala,Pyme,2024-04-21
+19,Carlos Méndez,,,Corporativo,2022-11-17
+10,Carlos Méndez,7.0,Mixco,Pyme,2022-06-13
+20,Andrea Rivas,,,VIP,2023-06-30
+1,Héctor Molina,0.0,Villa Nueva,Corporativo,2024-02-21
+21,Miguel Sánchez,53.0,Mixco,,2022-05-10
+21,José Martínez,9.0,Mixco,Pyme,2025-03-13
+5,Juan Pérez,6.0,Quetzaltenango,VIP,2023-12-12
+22,Daniela Flores,,Quetzaltenango,Corporativo,2026-02-04
+22,Andrea Rivas,70.0,Villa Nueva,VIP,2024-08-17
+32,Ricardo Cruz,,Guatemala,Pyme,2025-07-22
+23,Miguel Sánchez,,Guatemala,Corporativo,2022-04-24
+1,Carlos Méndez,,,Pyme,2022-06-22
+21,Paola Torres,2.0,Villa Nueva,Retail,2022-09-08
+16,José Martínez,32.0,,Pyme,2022-04-26
+18,Karla Pineda,8.0,Mixco,VIP,2025-08-13
+12,Karla Pineda,7.0,Villa Nueva,,2024-01-20
+24,Jorge Alvarado,12.0,Quetzaltenango,VIP,2024-06-30
+22,Ana López,,Quetzaltenango,VIP,2023-04-24
+24,José Martínez,15.0,Villa Nueva,Corporativo,2024-08-20
+13,José Martínez,63.0,Quetzaltenango,VIP,2023-12-14
+4,Sofía Morales,32.0,Villa Nueva,,2024-09-22
+28,Ricardo Cruz,,,,2022-04-16
+21,María González,5.0,Quetzaltenango,Retail,2022-11-05
+30,Juan Pérez,28.0,Quetzaltenango,Corporativo,2023-11-27
+15,Paola Torres,2.0,Quetzaltenango,Pyme,2024-04-13
+24,Juan Pérez,11.0,Villa Nueva,Corporativo,2023-03-13
+15,Ana López,,Quetzaltenango,Pyme,2022-07-18
+31,Carlos Méndez,,,Retail,2022-10-29
+27,Ana López,19.0,Mixco,Corporativo,2025-11-24
+32,Juan Pérez,5.0,Guatemala,Corporativo,2024-02-03
+34,Daniela Flores,,,,2024-01-05
+12,María González,70.0,Mixco,VIP,2023-10-12
+23,Héctor Molina,,Escuintla,,2025-06-20
+1,Juan Pérez,,Villa Nueva,Corporativo,2023-01-01
+33,José Martínez,12.0,Guatemala,Corporativo,2025-03-07
+15,Carlos Méndez,,Escuintla,VIP,2024-08-10
+14,Karla Pineda,,Villa Nueva,Retail,2022-04-01

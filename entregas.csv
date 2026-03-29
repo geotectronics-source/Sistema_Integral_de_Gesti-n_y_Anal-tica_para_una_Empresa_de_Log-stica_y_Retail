@@ -1,0 +1,41 @@
+entrega_id,venta_id,fecha_entrega,estado_entrega,tiempo_entrega_dias,zona
+8,25,2023-11-11,Entregado,3,Zona 1
+1,23,2025-02-24,Cancelado,0,
+8,8,2025-11-26,,3,Zona 7
+21,14,2025-11-04,Retrasado,7,Zona 4
+19,29,2023-07-26,Entregado,-2,Zona 4
+10,18,2025-08-25,,5,Zona 18
+19,12,2025-09-26,Retrasado,1,Zona 21
+14,27,2022-11-24,En tránsito,2,Zona 7
+21,9,2024-12-24,Retrasado,3,Zona 4
+33,7,2025-08-04,Entregado,-2,Zona 21
+26,18,2022-11-10,Cancelado,0,Zona 18
+3,3,2025-11-06,Cancelado,0,Zona 21
+4,2,2024-03-30,Cancelado,0,Zona 4
+4,34,2024-08-08,Entregado,14,Zona 9
+2,34,2024-10-29,Retrasado,-2,Zona 9
+24,33,2025-02-15,Cancelado,0,Zona 7
+25,10,2022-12-24,Cancelado,0,Zona 1
+28,29,2025-11-20,Retrasado,3,
+20,31,2025-11-10,Cancelado,0,Zona 21
+8,31,2023-01-10,Retrasado,1,Zona 9
+29,10,2025-06-06,,14,
+9,7,2025-05-14,Entregado,1,Zona 18
+34,26,2024-09-08,En tránsito,3,Zona 21
+5,23,2022-12-16,Entregado,-2,
+18,16,2022-07-28,Cancelado,0,Zona 18
+20,13,2023-12-18,Entregado,3,Zona 4
+33,14,2024-09-15,Retrasado,14,Zona 4
+24,10,2023-05-19,Retrasado,7,
+32,13,2024-01-11,En tránsito,2,Zona 9
+25,20,2022-12-24,Entregado,14,Zona 1
+29,1,2022-07-03,Entregado,7,Zona 4
+32,29,2024-02-01,Retrasado,-2,
+31,28,2024-03-06,Retrasado,-2,Zona 9
+24,17,2023-10-10,Entregado,1,Zona 21
+14,29,2022-08-26,En tránsito,3,Zona 7
+14,20,2025-06-19,En tránsito,14,Zona 21
+32,25,2023-10-26,En tránsito,3,Zona 18
+1,5,2025-02-24,Retrasado,1,Zona 4
+31,26,2024-04-07,Cancelado,0,Zona 4
+19,21,2022-06-03,,2,Zona 4
